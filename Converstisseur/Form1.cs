@@ -249,13 +249,13 @@ namespace conversion
         private int AjouterCarteSaisie(Panel parent, int y)
         {
             var carte = CreerCarte(parent, y, 136);
-            AjouterLabelSection(carte, "VALEUR À CONVERTIR", 20, 16);
+            AjouterLabelSection(carte, "VALEUR À CONVERTIR", 20, 14);
 
             // FIX BUG 3 : même logique — réutiliser txtValeur du Designer
             txtValeur.Parent = carte;
-            txtValeur.Location = new Point(20, 40);
-            txtValeur.Width = 440;
-            txtValeur.Height = 36;
+            txtValeur.Location = new Point(20, 42);
+            txtValeur.Width = carte.Width - 40;
+            txtValeur.Height = 40;
             txtValeur.Font = new Font("Segoe UI", 14f);
             txtValeur.BackColor = _surface2;
             txtValeur.ForeColor = _textPrimary;
